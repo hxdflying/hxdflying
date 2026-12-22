@@ -1,10 +1,10 @@
 ### Hi, I'm Xudong 👋
 
-I'm a PhD student at the University of Sussex working on **LLMs and AI agents**: how agents are built, and how they get evaluated.
+I'm a PhD student at the University of Sussex working on **LLMs and AI agents**: how agents are built, and how they get evaluated. I share what I learn about building agents with **17K+ followers on [X (@Xudong07452910)](https://x.com/Xudong07452910)**. It's the best place to follow my work, and my DMs are open for collaboration.
+
+<a href="https://x.com/Xudong07452910"><img alt="Follow @Xudong07452910 on X, 17K+ followers" src="https://img.shields.io/badge/Follow_%40Xudong07452910-17K%2B_followers-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 
 Most of my open-source time goes into [Benchmark Radar](https://github.com/ktwu01/benchmark-radar), a living database and search engine for AI benchmarks and evaluation. I contribute to the codebase and co-authored its [technical report](https://arxiv.org/abs/2609.11115). I also brought `gpt-image-2` image generation to [PaperBanana](https://github.com/llmsresearch/paperbanana), which generates academic figures and diagrams.
-
-[X @Xudong07452910](https://x.com/Xudong07452910) · [arXiv:2609.11115](https://arxiv.org/abs/2609.11115)
 
 ## Open source
 
