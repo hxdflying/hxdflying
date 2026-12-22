@@ -24,6 +24,4 @@ Most of my open-source time goes into [Benchmark Radar](https://github.com/ktwu0
 - [Point each reviewed benchmark's pages at one canonical page](https://github.com/ktwu01/benchmark-radar/pull/1637) <sub>benchmark-radar · 2026-12-19</sub>
 <!-- recent_prs ends -->
 
-I also build small agent tools of my own, such as [EvoPaw](https://github.com/hxdflying/EvoPaw) and [CodiePet](https://github.com/hxdflying/codie-pet).
-
 <sub>This list is rebuilt daily by a <a href="https://github.com/hxdflying/hxdflying/blob/main/.github/workflows/build-readme.yml">GitHub Action</a>.</sub>
