@@ -2,14 +2,14 @@
 
 I'm a PhD student at the University of Sussex working on **LLMs and AI agents**: how agents are built, and how they get evaluated.
 
-Most of my open-source time goes into [Benchmark Radar](https://github.com/ktwu01/benchmark-radar), a living database and search engine for AI benchmarks and evaluation. I contribute to the codebase and co-authored its [technical report](https://arxiv.org/abs/2609.11115). I've also contributed to [PaperBanana](https://github.com/llmsresearch/paperbanana), which generates academic figures and diagrams.
+Most of my open-source time goes into [Benchmark Radar](https://github.com/ktwu01/benchmark-radar), a living database and search engine for AI benchmarks and evaluation. I contribute to the codebase and co-authored its [technical report](https://arxiv.org/abs/2609.11115). I also brought `gpt-image-2` image generation to [PaperBanana](https://github.com/llmsresearch/paperbanana), which generates academic figures and diagrams.
 
 [X @Xudong07452910](https://x.com/Xudong07452910) · [arXiv:2609.11115](https://arxiv.org/abs/2609.11115)
 
 ## Open source
 
 - **[Benchmark Radar](https://github.com/ktwu01/benchmark-radar)** <a href="https://github.com/ktwu01/benchmark-radar/stargazers"><img alt="Benchmark Radar stars" align="top" src="https://img.shields.io/github/stars/ktwu01/benchmark-radar?style=flat-square&color=24292F"></a> — a living database and search engine for AI benchmarks and evaluation. <!-- br_pr_count starts -->21<!-- br_pr_count ends --> merged pull requests so far, across search ranking, benchmark record pages, site performance and CI hardening. Co-author of the [technical report](https://arxiv.org/abs/2609.11115).
-- **[PaperBanana](https://github.com/llmsresearch/paperbanana)** <a href="https://github.com/llmsresearch/paperbanana/stargazers"><img alt="PaperBanana stars" align="top" src="https://img.shields.io/github/stars/llmsresearch/paperbanana?style=flat-square&color=24292F"></a> — automated academic figures and diagrams. Added `gpt-image-2` image generation ([#198](https://github.com/llmsresearch/paperbanana/pull/198)).
+- **[PaperBanana](https://github.com/llmsresearch/paperbanana)** <a href="https://github.com/llmsresearch/paperbanana/stargazers"><img alt="PaperBanana stars" align="top" src="https://img.shields.io/github/stars/llmsresearch/paperbanana?style=flat-square&color=24292F"></a> — an open-source implementation of Google Research's PaperBanana that generates academic figures, diagrams and research visuals. I added OpenAI `gpt-image-2` image generation: custom `width×height` output sizes, an image-quality setting wired through the config, the pipeline and the visualizer agent, validation for the new options, and cost tracking for the model, all covered by tests. I built it in [my fork](https://github.com/hxdflying/paperbanana) <a href="https://github.com/hxdflying/paperbanana/stargazers"><img alt="hxdflying/paperbanana stars" align="top" src="https://img.shields.io/github/stars/hxdflying/paperbanana?style=flat-square&color=24292F"></a>, and it was merged upstream in [#198](https://github.com/llmsresearch/paperbanana/pull/198).
 
 ## Recently merged pull requests
 
