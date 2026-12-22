@@ -1,66 +1,71 @@
-<h1 align="center">Hi, I'm Xudong Han 👋</h1>
+### Hi, I'm Xudong 👋
 
-<p align="center">
-  PhD student at the <b>University of Sussex</b> · I build <b>LLM agents</b> and the tooling around them
-</p>
+I'm a PhD student at the University of Sussex working on **LLMs and AI agents**. I like agents that are local-first and file-based — skills you can read, diff and version, running on your own machine — and I care about how agents get evaluated.
 
-<p align="center">
-  <a href="https://hxdflying.github.io"><img alt="Blog" src="https://img.shields.io/badge/Blog-一叶一孤舟-0EA5E9?style=flat-square&logo=rss&logoColor=white"></a>
-  <a href="https://arxiv.org/abs/2609.11115"><img alt="arXiv 2609.11115" src="https://img.shields.io/badge/arXiv-2609.11115-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
-  <a href="https://x.com/Xudong07452910"><img alt="X @Xudong07452910" src="https://img.shields.io/badge/X-@Xudong07452910-000000?style=flat-square&logo=x&logoColor=white"></a>
-  <a href="https://github.com/hxdflying?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/hxdflying?style=flat-square&logo=github&label=Follow&color=111827"></a>
-</p>
+I created [EvoPaw](https://github.com/hxdflying/EvoPaw), a Feishu work assistant built around a Skills ecosystem, and [CodiePet](https://github.com/hxdflying/codie-pet), a Codex plugin that turns a photo into an animated coding companion. I contribute to [Benchmark Radar](https://github.com/ktwu01/benchmark-radar), a living database and search engine for AI benchmarks, and co-authored its [technical report](https://arxiv.org/abs/2609.11115).
 
----
+[Blog](https://hxdflying.github.io) · [X @Xudong07452910](https://x.com/Xudong07452910) · [arXiv:2609.11115](https://arxiv.org/abs/2609.11115)
 
-### 🧭 About
-
-- 🔬 Researching **LLMs and AI agents** — how agents pick up new skills, remember across sessions, and get evaluated honestly.
-- 🛠️ I like agents that are **local-first** and **file-based**: capabilities you can read, diff and version, running on your own machine.
-- 🌱 Most of my open-source time goes into my own agent projects and into [Benchmark Radar](https://github.com/ktwu01/benchmark-radar).
-
-### 🚀 Projects
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hxdflying/EvoPaw">🐾 EvoPaw · 小爪子</a></h4>
-      <p>A local-first <b>Feishu work assistant</b> built around a file-based Skills ecosystem. Multi-provider agent runtime, three-layer memory with pgvector recall, voice in and out — no public webhook, your data stays on your box.</p>
+      <h4><a href="https://github.com/hxdflying/EvoPaw">EvoPaw · 小爪子</a></h4>
+      <p>A local-first <b>Feishu work assistant</b> built around a file-based Skills ecosystem. Multi-provider agent runtime, three-layer memory with pgvector recall, voice in and out. No public webhook; your data stays on your box.</p>
       <p>
-        <img alt="Stars" src="https://img.shields.io/github/stars/hxdflying/EvoPaw?style=flat-square&color=F59E0B">
-        <img alt="Forks" src="https://img.shields.io/github/forks/hxdflying/EvoPaw?style=flat-square&color=64748B">
-        <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+        <a href="https://github.com/hxdflying/EvoPaw/stargazers"><img alt="EvoPaw stars" src="https://img.shields.io/github/stars/hxdflying/EvoPaw?style=flat-square&color=24292F"></a>
+        <a href="https://github.com/hxdflying/EvoPaw/forks"><img alt="EvoPaw forks" src="https://img.shields.io/github/forks/hxdflying/EvoPaw?style=flat-square&color=24292F"></a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/hxdflying/codie-pet">🎨 CodiePet</a></h4>
+      <h4><a href="https://github.com/hxdflying/codie-pet">CodiePet</a></h4>
       <p>
         <img align="right" width="84" alt="CodiePet coding state" src="https://raw.githubusercontent.com/hxdflying/codie-pet/main/image/coding.gif">
-        A <b>Codex plugin</b> that turns one photo into an animated Q-style avatar pack. Six states — idle, peek, loading, coding, error, done — that follow what the agent is doing.
+        A <b>Codex plugin</b> that turns one photo into an animated Q-style avatar pack. Six states (idle, peek, loading, coding, error, done) that follow what the agent is doing.
       </p>
       <p>
-        <img alt="Stars" src="https://img.shields.io/github/stars/hxdflying/codie-pet?style=flat-square&color=F59E0B">
-        <img alt="No runtime dependencies" src="https://img.shields.io/badge/runtime-no%20deps-10A37F?style=flat-square">
+        <a href="https://github.com/hxdflying/codie-pet/stargazers"><img alt="CodiePet stars" src="https://img.shields.io/github/stars/hxdflying/codie-pet?style=flat-square&color=24292F"></a>
       </p>
     </td>
   </tr>
 </table>
 
-Also: [speech2text](https://github.com/hxdflying/speech2text) — a small web demo for transcribing medical conversations with per-specialty hotword sets.
+## Open source
 
-### 🤝 Open-source contributions
+- **[Benchmark Radar](https://github.com/ktwu01/benchmark-radar)** <a href="https://github.com/ktwu01/benchmark-radar/stargazers"><img alt="Benchmark Radar stars" align="top" src="https://img.shields.io/github/stars/ktwu01/benchmark-radar?style=flat-square&color=24292F"></a> — a living database and search engine for AI benchmarks and evaluation. <!-- br_pr_count starts -->21<!-- br_pr_count ends --> merged pull requests so far, across search ranking, benchmark record pages, site performance and CI hardening. Co-author of the [technical report](https://arxiv.org/abs/2609.11115).
+- **[PaperBanana](https://github.com/llmsresearch/paperbanana)** <a href="https://github.com/llmsresearch/paperbanana/stargazers"><img alt="PaperBanana stars" align="top" src="https://img.shields.io/github/stars/llmsresearch/paperbanana?style=flat-square&color=24292F"></a> — automated academic figures and diagrams. Added `gpt-image-2` image generation ([#198](https://github.com/llmsresearch/paperbanana/pull/198)).
 
-| Project | What I did |
-| --- | --- |
-| [**Benchmark Radar**](https://github.com/ktwu01/benchmark-radar) <br> <sub>Living database and search engine for AI benchmarks and evaluation</sub> | Regular contributor — 20+ merged PRs across search ranking, benchmark record pages, site performance and CI hardening. Co-author of the technical report ([arXiv:2609.11115](https://arxiv.org/abs/2609.11115)). |
-| [**PaperBanana**](https://github.com/llmsresearch/paperbanana) <br> <sub>Automated academic figures and diagrams</sub> | Added `gpt-image-2` image generation support ([#198](https://github.com/llmsresearch/paperbanana/pull/198)). |
+<table>
+<tr>
+<td width="60%" valign="top">
 
-### ✍️ Writing
+**Recently merged pull requests**
 
-I keep a blog, [**一叶一孤舟**](https://hxdflying.github.io), with notes on PhD life and the things I learn along the way (mostly in Chinese).
+<!-- recent_prs starts -->
+- [Reduce Today/Library/language INP by deferring closed filter selects and caching archive sorts](https://github.com/ktwu01/benchmark-radar/pull/1708) <sub>benchmark-radar · 2026-12-22</sub>
+- [Demote vendor-internal benchmarks behind public ones in default search order](https://github.com/ktwu01/benchmark-radar/pull/1707) <sub>benchmark-radar · 2026-12-22</sub>
+- [Apply consumer Skill rules R5, R4, and R1 and return wrong\_layer in show](https://github.com/ktwu01/benchmark-radar/pull/1703) <sub>benchmark-radar · 2026-12-22</sub>
+- [Name imported records after arXiv, GitHub or Hugging Face, not the importer](https://github.com/ktwu01/benchmark-radar/pull/1699) <sub>benchmark-radar · 2026-12-22</sub>
+- [Keep the first screen still while a page's data and script arrive](https://github.com/ktwu01/benchmark-radar/pull/1639) <sub>benchmark-radar · 2026-12-20</sub>
+- [Refresh the Claire Radar snapshot every week through a reviewed pull request](https://github.com/ktwu01/benchmark-radar/pull/1686) <sub>benchmark-radar · 2026-12-20</sub>
+<!-- recent_prs ends -->
 
----
+</td>
+<td width="40%" valign="top">
 
-<p align="center">
-  <sub>Open to collaboration on agents, skills and evaluation — reach me on <a href="https://x.com/Xudong07452910">X</a> or open an issue on any of my repos.</sub>
-</p>
+**On my blog**
+
+<!-- blog starts -->
+- [2025 年度总结：稳住节奏，向内生长](https://hxdflying.github.io/2025/12/31/2025-summary/) <sub>2025-12-31</sub>
+- [博士随感(1)——开始自己博士生涯](https://hxdflying.github.io/2023/03/02/%E8%AF%BB%E5%8D%9A%E6%84%9F%E6%82%9F1/) <sub>2023-03-02</sub>
+- [yolov1-v3学习笔记](https://hxdflying.github.io/2023/03/01/yolo/) <sub>2023-03-01</sub>
+<!-- blog ends -->
+
+More on [一叶一孤舟](https://hxdflying.github.io) (mostly in Chinese)
+
+</td>
+</tr>
+</table>
+
+<sub>The two lists above are rebuilt daily by a <a href="https://github.com/hxdflying/hxdflying/blob/main/.github/workflows/build-readme.yml">GitHub Action</a>.</sub>
