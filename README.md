@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://hxdflying.github.io"><img alt="Blog" src="https://img.shields.io/badge/Blog-一叶一孤舟-0EA5E9?style=flat-square&logo=rss&logoColor=white"></a>
   <a href="https://arxiv.org/abs/2609.11115"><img alt="arXiv 2609.11115" src="https://img.shields.io/badge/arXiv-2609.11115-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
+  <a href="https://x.com/Xudong07452910"><img alt="X @Xudong07452910" src="https://img.shields.io/badge/X-@Xudong07452910-000000?style=flat-square&logo=x&logoColor=white"></a>
   <a href="https://github.com/hxdflying?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/hxdflying?style=flat-square&logo=github&label=Follow&color=111827"></a>
 </p>
 
@@ -61,5 +62,5 @@ I keep a blog, [**一叶一孤舟**](https://hxdflying.github.io), with notes on
 ---
 
 <p align="center">
-  <sub>Open to collaboration on agents, skills and evaluation — the easiest way to reach me is an issue or discussion on any of my repos.</sub>
+  <sub>Open to collaboration on agents, skills and evaluation — reach me on <a href="https://x.com/Xudong07452910">X</a> or open an issue on any of my repos.</sub>
 </p>
