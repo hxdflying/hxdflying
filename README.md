@@ -15,14 +15,14 @@ I'm a collaborator on [nanobot](https://github.com/HKUDS/nanobot), HKUDS's light
 ## Recently merged pull requests
 
 <!-- recent_prs starts -->
+- [perf(memory): avoid quadratic token recounts when compacting an oversized chat](https://github.com/HKUDS/nanobot/pull/7587) <sub>nanobot · 2026-12-25</sub>
+- [fix(exec): stop blocking PowerShell Format-Table and other display cmdlets](https://github.com/HKUDS/nanobot/pull/7584) <sub>nanobot · 2026-12-24</sub>
 - [Reduce Today/Library/language INP by deferring closed filter selects and caching archive sorts](https://github.com/ktwu01/benchmark-radar/pull/1708) <sub>benchmark-radar · 2026-12-22</sub>
 - [Demote vendor-internal benchmarks behind public ones in default search order](https://github.com/ktwu01/benchmark-radar/pull/1707) <sub>benchmark-radar · 2026-12-22</sub>
 - [Apply consumer Skill rules R5, R4, and R1 and return wrong\_layer in show](https://github.com/ktwu01/benchmark-radar/pull/1703) <sub>benchmark-radar · 2026-12-22</sub>
 - [Name imported records after arXiv, GitHub or Hugging Face, not the importer](https://github.com/ktwu01/benchmark-radar/pull/1699) <sub>benchmark-radar · 2026-12-22</sub>
 - [Keep the first screen still while a page's data and script arrive](https://github.com/ktwu01/benchmark-radar/pull/1639) <sub>benchmark-radar · 2026-12-20</sub>
 - [Refresh the Claire Radar snapshot every week through a reviewed pull request](https://github.com/ktwu01/benchmark-radar/pull/1686) <sub>benchmark-radar · 2026-12-20</sub>
-- [Show each benchmark's authors, and answer who made it and how many scores it has](https://github.com/ktwu01/benchmark-radar/pull/1638) <sub>benchmark-radar · 2026-12-19</sub>
-- [Point each reviewed benchmark's pages at one canonical page](https://github.com/ktwu01/benchmark-radar/pull/1637) <sub>benchmark-radar · 2026-12-19</sub>
 <!-- recent_prs ends -->
 
 <sub>This list is rebuilt daily by a <a href="https://github.com/hxdflying/hxdflying/blob/main/.github/workflows/build-readme.yml">GitHub Action</a>.</sub>
