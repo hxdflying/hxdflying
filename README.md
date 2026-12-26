@@ -9,20 +9,20 @@ I'm a collaborator on [nanobot](https://github.com/HKUDS/nanobot), HKUDS's light
 ## Open source
 
 - **[nanobot](https://github.com/HKUDS/nanobot)** <a href="https://github.com/HKUDS/nanobot/stargazers"><img alt="nanobot stars" align="top" src="https://img.shields.io/github/stars/HKUDS/nanobot?style=flat-square&color=24292F"></a> — a lightweight open-source personal agent from HKUDS. I'm a collaborator on the project.
-- **[Benchmark Radar](https://github.com/ktwu01/benchmark-radar)** <a href="https://github.com/ktwu01/benchmark-radar/stargazers"><img alt="Benchmark Radar stars" align="top" src="https://img.shields.io/github/stars/ktwu01/benchmark-radar?style=flat-square&color=24292F"></a> — a living database and search engine for AI benchmarks and evaluation. <!-- br_pr_count starts -->21<!-- br_pr_count ends --> merged pull requests so far, across search ranking, benchmark record pages, site performance and CI hardening. Co-author of the [technical report](https://arxiv.org/abs/2609.11115).
+- **[Benchmark Radar](https://github.com/ktwu01/benchmark-radar)** <a href="https://github.com/ktwu01/benchmark-radar/stargazers"><img alt="Benchmark Radar stars" align="top" src="https://img.shields.io/github/stars/ktwu01/benchmark-radar?style=flat-square&color=24292F"></a> — a living database and search engine for AI benchmarks and evaluation. <!-- br_pr_count starts -->28<!-- br_pr_count ends --> merged pull requests so far, across search ranking, benchmark record pages, site performance and CI hardening. Co-author of the [technical report](https://arxiv.org/abs/2609.11115).
 - **[PaperBanana](https://github.com/llmsresearch/paperbanana)** <a href="https://github.com/llmsresearch/paperbanana/stargazers"><img alt="PaperBanana stars" align="top" src="https://img.shields.io/github/stars/llmsresearch/paperbanana?style=flat-square&color=24292F"></a> — automated academic figures and diagrams. Contributed `gpt-image-2` image generation support, built in [my fork](https://github.com/hxdflying/paperbanana) <a href="https://github.com/hxdflying/paperbanana/stargazers"><img alt="hxdflying/paperbanana stars" align="top" src="https://img.shields.io/github/stars/hxdflying/paperbanana?style=flat-square&color=24292F"></a> and merged upstream ([#198](https://github.com/llmsresearch/paperbanana/pull/198)).
 
 ## Recently merged pull requests
 
 <!-- recent_prs starts -->
+- [Add reusable topic radars, saved CLI watches, and per-direction RSS feeds](https://github.com/ktwu01/benchmark-radar/pull/1710) <sub>benchmark-radar · 2026-12-26</sub>
+- [Show disclosed impact evidence badges on catalog search rows](https://github.com/ktwu01/benchmark-radar/pull/1702) <sub>benchmark-radar · 2026-12-26</sub>
+- [Include machine-readable coverage\_window in search responses](https://github.com/ktwu01/benchmark-radar/pull/1704) <sub>benchmark-radar · 2026-12-26</sub>
+- [Add OpenPhysics-Bench and its leaderboard results (#1743)](https://github.com/ktwu01/benchmark-radar/pull/1746) <sub>benchmark-radar · 2026-12-26</sub>
+- [List where paper upvotes and GitHub stars disagree most](https://github.com/ktwu01/benchmark-radar/pull/1734) <sub>benchmark-radar · 2026-12-26</sub>
+- [Add the contextual IRT evaluation paper the daily arXiv feed missed](https://github.com/ktwu01/benchmark-radar/pull/1733) <sub>benchmark-radar · 2026-12-26</sub>
+- [Show the OpenSSF Scorecard badge in both READMEs](https://github.com/ktwu01/benchmark-radar/pull/1732) <sub>benchmark-radar · 2026-12-26</sub>
 - [perf(memory): avoid quadratic token recounts when compacting an oversized chat](https://github.com/HKUDS/nanobot/pull/7587) <sub>nanobot · 2026-12-25</sub>
-- [fix(exec): stop blocking PowerShell Format-Table and other display cmdlets](https://github.com/HKUDS/nanobot/pull/7584) <sub>nanobot · 2026-12-24</sub>
-- [Reduce Today/Library/language INP by deferring closed filter selects and caching archive sorts](https://github.com/ktwu01/benchmark-radar/pull/1708) <sub>benchmark-radar · 2026-12-22</sub>
-- [Demote vendor-internal benchmarks behind public ones in default search order](https://github.com/ktwu01/benchmark-radar/pull/1707) <sub>benchmark-radar · 2026-12-22</sub>
-- [Apply consumer Skill rules R5, R4, and R1 and return wrong\_layer in show](https://github.com/ktwu01/benchmark-radar/pull/1703) <sub>benchmark-radar · 2026-12-22</sub>
-- [Name imported records after arXiv, GitHub or Hugging Face, not the importer](https://github.com/ktwu01/benchmark-radar/pull/1699) <sub>benchmark-radar · 2026-12-22</sub>
-- [Keep the first screen still while a page's data and script arrive](https://github.com/ktwu01/benchmark-radar/pull/1639) <sub>benchmark-radar · 2026-12-20</sub>
-- [Refresh the Claire Radar snapshot every week through a reviewed pull request](https://github.com/ktwu01/benchmark-radar/pull/1686) <sub>benchmark-radar · 2026-12-20</sub>
 <!-- recent_prs ends -->
 
 <sub>This list is rebuilt daily by a <a href="https://github.com/hxdflying/hxdflying/blob/main/.github/workflows/build-readme.yml">GitHub Action</a>.</sub>
